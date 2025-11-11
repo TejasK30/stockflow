@@ -1,0 +1,29 @@
+{
+  "name": "task-part-3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "dev": "ts-node ./src/app.ts",
+    "generate": "prisma generate",
+    "migrate-dev": "prisma migrate dev",
+    "push": "prisma db push",
+    "seed": "ts-node src/controllers/seed.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.12.1",
+  "dependencies": {
+    "@prisma/client": "6.12.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.1.0",
+    "prisma": "^6.12.0",
+    "ts-node": "^10.9.2"
+  }
+}
